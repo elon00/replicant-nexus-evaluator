@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms replicant_nexus_evaluator_reentrancy_blocked
+#print axioms replicant_nexus_evaluator_underpaid_rejected
+#print axioms replicant_nexus_evaluator_zero_owner_rejected
+#print axioms replicant_nexus_evaluator_mint_preserves_cap
+#print axioms replicant_nexus_evaluator_mint_conserves_supply_diff
+end LeanVerify
